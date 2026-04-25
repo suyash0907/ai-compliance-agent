@@ -1,0 +1,22 @@
+{
+  "source": "Core Banking System — CBS REST API v3",
+  "fetched_at": "2025-04-18T09:15:00Z",
+  "entity": "FinCorp NBFC Ltd",
+  "period": "Q1-FY2025-26",
+
+  "car_pct": 18.8,
+  "tier1_pct": 16.2,
+  "tier2_pct": 2.6,
+  "total_assets_cr": 48320,
+  "risk_weighted_assets_cr": 31480,
+  "tier1_capital_cr": 5102,
+  "tier2_capital_cr": 812,
+  "total_capital_cr": 5914,
+
+  "npa_pct": 3.8,
+  "net_npa_pct": 2.1,
+  "sbe_pct": 14.1,
+
+  "lcr_pct": 112.0,
+  "nsfr_pct": 108.5
+}

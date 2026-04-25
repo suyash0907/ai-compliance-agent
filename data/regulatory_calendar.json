@@ -1,0 +1,51 @@
+[
+  {
+    "id": "OBL-001",
+    "circular_ref": "RBI DNBR.CC.PD.No.109/03.10.001/2019",
+    "regulator": "RBI",
+    "obligation": "Monthly Return on Capital Adequacy Ratio (CAR)",
+    "due_date": "2025-04-15",
+    "frequency": "Monthly",
+    "threshold": "Minimum CAR >= 15%",
+    "penalty": "Up to Rs 1 Cr per day of delay",
+    "status": "OVERDUE",
+    "priority": "HIGH"
+  },
+  {
+    "id": "OBL-002",
+    "circular_ref": "SEBI/HO/IMD/IMD-I DOF3/P/CIR/2021/652",
+    "regulator": "SEBI",
+    "obligation": "Quarterly Portfolio Disclosure — Mutual Fund Holdings",
+    "due_date": "2025-04-23",
+    "frequency": "Quarterly",
+    "threshold": "All holdings > 1% of AUM must be disclosed",
+    "penalty": "Show cause notice + suspension of operations",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH"
+  },
+  {
+    "id": "OBL-003",
+    "circular_ref": "RBI Master Direction — KYC 2016 (updated 2024)",
+    "regulator": "RBI",
+    "obligation": "Annual KYC Refresh — High-risk customer segment",
+    "due_date": "2025-03-31",
+    "frequency": "Annual",
+    "threshold": "100% of high-risk customers refreshed",
+    "penalty": "Fine up to Rs 10 Lakh per violation",
+    "status": "SUBMITTED",
+    "submitted_ref": "KYC-2025-Q1-0042",
+    "priority": "HIGH"
+  },
+  {
+    "id": "OBL-004",
+    "circular_ref": "SEBI LODR Regulation 27(2)",
+    "regulator": "SEBI",
+    "obligation": "Quarterly Corporate Governance Report",
+    "due_date": "2025-05-21",
+    "frequency": "Quarterly",
+    "threshold": "Board composition, audit committee, related-party disclosures",
+    "penalty": "Fine up to Rs 5 Cr",
+    "status": "UPCOMING",
+    "priority": "MEDIUM"
+  }
+]

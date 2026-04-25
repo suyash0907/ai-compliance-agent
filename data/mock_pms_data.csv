@@ -1,0 +1,24 @@
+security,isin,aum_pct,value_cr,category
+Reliance Industries Ltd,INE002A01018,8.4,1078.56,Equity
+HDFC Bank Ltd,INE040A01034,7.2,924.48,Equity
+Infosys Ltd,INE009A01021,6.9,885.96,Equity
+ICICI Bank Ltd,INE090A01021,8.1,1040.04,Equity
+TCS Ltd,INE467B01029,7.8,1001.52,Equity
+Wipro Ltd,INE075A01022,3.2,410.88,Equity
+Bajaj Finance Ltd,INE296A01024,2.8,359.52,Equity
+Kotak Mahindra Bank,INE237A01028,2.1,269.64,Equity
+Larsen & Toubro Ltd,INE018A01030,1.9,243.96,Equity
+Axis Bank Ltd,INE238A01034,1.6,205.44,Equity
+State Bank of India,INE062A01020,1.4,179.76,Equity
+HUL Ltd,INE030A01027,1.3,166.92,Equity
+Maruti Suzuki,INE585B01010,1.2,154.08,Equity
+Asian Paints,INE021A01026,1.1,141.24,Equity
+Titan Company,INE280A01028,1.05,134.82,Equity
+10Y GoI Bond 2034,IN0020230174,8.1,1040.04,Debt
+7.5Y GoI Bond 2032,IN0020210094,6.2,795.88,Debt
+AAA Corp Bond - HDFC,INE001A07SO1,4.8,616.32,Debt
+AA Corp Bond - L&T Finance,INE691I07338,3.1,398.04,Debt
+AAA Corp Bond - Bajaj,INE296A07HQ4,2.8,359.52,Debt
+T-Bills 91day,IN002020037,1.8,231.12,DebtMF
+Liquid Fund Units,INF209KB1RK2,2.2,282.48,Liquid
+Cash & Equivalents,,0.9,115.56,Cash

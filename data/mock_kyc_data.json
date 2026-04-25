@@ -1,0 +1,18 @@
+{
+  "source": "KYC Database JSON endpoint",
+  "fetched_at": "2025-04-18T09:16:00Z",
+  "summary": {
+    "total_customers": 284312,
+    "high_risk_count": 4218,
+    "medium_risk_count": 38920,
+    "low_risk_count": 241174,
+    "kyc_refresh_pct": 99.3,
+    "kyc_pending_count": 28
+  },
+  "pending_kyc_sample": [
+    { "cif_id": "CIF****1234", "risk_category": "HIGH", "last_kyc": "2022-03-10", "days_overdue": 14 },
+    { "cif_id": "CIF****5678", "risk_category": "HIGH", "last_kyc": "2022-01-22", "days_overdue": 61 },
+    { "cif_id": "CIF****9012", "risk_category": "HIGH", "last_kyc": "2021-12-05", "days_overdue": 109 }
+  ],
+  "note": "CIF IDs masked for data privacy"
+}
